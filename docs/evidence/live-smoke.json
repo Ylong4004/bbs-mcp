@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "film": "bbs_mcp_smoke/a2fb473e-61d1-488e-a3b7-67dfb27150e9",
+  "status": {
+    "name": "BBS MCP",
+    "version": "0.1.0",
+    "bbs": "2.7-1.21.11",
+    "addon_api": 2,
+    "world_loaded": true,
+    "singleplayer": true,
+    "irlights": true,
+    "time_unit": "tick",
+    "ticks_per_second": 20,
+    "rotation_input": "degrees (rotate); native r uses radians",
+    "methods": [
+      "project.list",
+      "project.read",
+      "project.create",
+      "project.open",
+      "project.save",
+      "project.backup",
+      "project.export",
+      "project.import",
+      "project.undo",
+      "project.redo",
+      "actor.create",
+      "actor.delete",
+      "model.list",
+      "model.bones",
+      "properties.list",
+      "properties.set",
+      "rig.ik",
+      "timeline.read",
+      "timeline.sample",
+      "timeline.seek",
+      "keyframes.batch",
+      "animation.loop",
+      "camera.keyframes",
+      "render.capture"
+    ]
+  },
+  "checks": [
+    "real_model_and_stable_bone_read",
+    "template_keys_written_to_native_bone_track",
+    "degrees_to_native_radians_verified",
+    "bone_batch_atomicity",
+    "native_ik_configuration",
+    "irlights_native_property_animation",
+    "real_export_texture_capture_two_distinct_frames"
+  ],
+  "captures": [
+    {
+      "film": "bbs_mcp_smoke/a2fb473e-61d1-488e-a3b7-67dfb27150e9",
+      "frame": 0.0,
+      "revision": "8157d24fad1c641d64f05a060e64ee6bdbf0f5967c9fb6da91db2e59eb4c0341",
+      "width": 960,
+      "height": 540,
+      "mime_type": "image/png",
+      "file": "E:\\MC\\bbs-mcp\\mod\\run\\config\\bbs-mcp\\renders\\71559621-e084-4c78-8413-1d1b1dd3c129.png",
+      "sha256": "c5a9276d2feda94dd07aa48179b5b8962cd53b3fce37f9b7a6d9f8bd01aa0ed8"
+    },
+    {
+      "film": "bbs_mcp_smoke/a2fb473e-61d1-488e-a3b7-67dfb27150e9",
+      "frame": 18.0,
+      "revision": "8157d24fad1c641d64f05a060e64ee6bdbf0f5967c9fb6da91db2e59eb4c0341",
+      "width": 960,
+      "height": 540,
+      "mime_type": "image/png",
+      "file": "E:\\MC\\bbs-mcp\\mod\\run\\config\\bbs-mcp\\renders\\4556c273-9003-429a-a858-9f2ec25b0eba.png",
+      "sha256": "fa85dd654d5b13f66c9b9c4fc45486b1280c2771922d257d19ef572de1c8bde8"
+    }
+  ],
+  "seconds": 1.6276875000039581
+}

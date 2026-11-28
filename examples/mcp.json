@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "bbs_mcp": {
+      "command": "C:\\path\\to\\bbs-mcp\\python\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "bbs_mcp.server", "--game-dir", "C:\\path\\to\\minecraft-instance"],
+      "env": {"PYTHONUTF8": "1"}
+    }
+  }
+}

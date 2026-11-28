@@ -1,0 +1,10 @@
+# Self-contained source installed into the Minecraft version directory.
+# uv must be on PATH. The first start may install Python dependencies.
+[mcp_servers.bbs_mcp]
+command = 'uv'
+args = ['--directory', 'C:\path\to\minecraft-instance\bbs-mcp\server', 'run', '--frozen', '--no-dev', '--python', '3.11', 'bbs-mcp', '--game-dir', 'C:\path\to\minecraft-instance']
+startup_timeout_sec = 60
+tool_timeout_sec = 60
+
+[mcp_servers.bbs_mcp.env]
+PYTHONUTF8 = '1'

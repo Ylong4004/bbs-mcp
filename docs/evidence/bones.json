@@ -1,0 +1,375 @@
+{
+  "model": "player/steve",
+  "bones": [
+    {
+      "name": "anchor",
+      "rest_translation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "anchor_low",
+      "parent": "anchor",
+      "rest_translation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "low_body",
+      "parent": "anchor_low",
+      "rest_translation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "body",
+      "parent": "low_body",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "left_arm",
+      "parent": "body",
+      "rest_translation": [
+        -6.0,
+        22.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "left_arm_end",
+      "parent": "left_arm",
+      "rest_translation": [
+        -6.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "left_arm_item",
+      "parent": "left_arm",
+      "rest_translation": [
+        -6.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_left_arm",
+      "parent": "left_arm",
+      "rest_translation": [
+        -6.0,
+        22.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "right_arm",
+      "parent": "body",
+      "rest_translation": [
+        6.0,
+        22.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "right_arm_end",
+      "parent": "right_arm",
+      "rest_translation": [
+        6.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "right_arm_item",
+      "parent": "right_arm",
+      "rest_translation": [
+        6.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_right_arm",
+      "parent": "right_arm",
+      "rest_translation": [
+        6.0,
+        22.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "torso",
+      "parent": "body",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_chest",
+      "parent": "torso",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_leggings",
+      "parent": "torso",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "body_end",
+      "parent": "body",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "head",
+      "parent": "low_body",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "headwear",
+      "parent": "head",
+      "rest_translation": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_helmet",
+      "parent": "head",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "right_leg",
+      "parent": "anchor_low",
+      "rest_translation": [
+        2.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "right_leg_end",
+      "parent": "right_leg",
+      "rest_translation": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_right_leg",
+      "parent": "right_leg",
+      "rest_translation": [
+        2.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_right_boot",
+      "parent": "right_leg",
+      "rest_translation": [
+        2.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "left_leg",
+      "parent": "anchor_low",
+      "rest_translation": [
+        -2.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "left_leg_end",
+      "parent": "left_leg",
+      "rest_translation": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_left_leg",
+      "parent": "left_leg",
+      "rest_translation": [
+        -2.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "armor_left_boot",
+      "parent": "left_leg",
+      "rest_translation": [
+        -2.0,
+        12.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "controller_right_arm",
+      "parent": "anchor",
+      "rest_translation": [
+        6.0,
+        11.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "pole_right_arm",
+      "parent": "controller_right_arm",
+      "rest_translation": [
+        6.0,
+        18.0,
+        10.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "controller_left_arm",
+      "parent": "anchor",
+      "rest_translation": [
+        -6.0,
+        11.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "pole_left_arm",
+      "parent": "controller_left_arm",
+      "rest_translation": [
+        -6.0,
+        18.0,
+        10.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "controller_right_leg",
+      "parent": "anchor",
+      "rest_translation": [
+        2.0,
+        -1.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "pole_right_leg",
+      "parent": "controller_right_leg",
+      "rest_translation": [
+        2.0,
+        6.0,
+        -8.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "controller_left_leg",
+      "parent": "anchor",
+      "rest_translation": [
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "pole_left_leg",
+      "parent": "controller_left_leg",
+      "rest_translation": [
+        -2.0,
+        6.0,
+        -8.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "controller_body",
+      "parent": "anchor",
+      "rest_translation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation_storage": "degrees"
+    },
+    {
+      "name": "pole_body",
+      "parent": "controller_body",
+      "rest_translation": [
+        0.0,
+        18.0,
+        8.0
+      ],
+      "rotation_storage": "degrees"
+    }
+  ],
+  "pose": {}
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "film": "bbs_mcp_selftest/a8f97929-c672-4811-b153-f89b3aee41dd",
+  "checks": [
+    "native_interpolation",
+    "batch_atomicity",
+    "undo",
+    "redo",
+    "manual_edit_undo_conflict",
+    "native_save_roundtrip"
+  ]
+}

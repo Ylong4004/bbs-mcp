@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bbs-mcp"
+version = "0.1.0"
+description = "BBS FS 原生动画编辑 MCP Server"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "歪浪Ylong"}]
+license = "MIT"
+dependencies = ["mcp>=1.20,<2", "httpx>=0.28,<1"]
+
+[project.scripts]
+bbs-mcp = "bbs_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-asyncio>=0.25,<2", "build>=1.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bbs_mcp"]

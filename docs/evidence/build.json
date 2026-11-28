@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "author": "歪浪Ylong",
+  "java_tests": 3,
+  "python_tests": 30,
+  "artifacts": [
+    {
+      "file": "mod\\build\\libs\\bbs-mcp-0.1.0.jar",
+      "sha256": "287ef1caa849a97f1160a90e655484920d7b00523f08f1679c3bff07224ee0eb"
+    },
+    {
+      "file": "python\\dist\\bbs_mcp-0.1.0-py3-none-any.whl",
+      "sha256": "e91b353392d2eccf6d27c45e000bfc873eaa9a505705d7f2d057b8067a512576"
+    }
+  ]
+}

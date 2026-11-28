@@ -1,0 +1,12 @@
+{
+  "description": "右手挥手",
+  "duration": 60,
+  "start": 0,
+  "rig": {
+    "actor": "REPLACE_WITH_ACTUAL_STABLE_ID",
+    "bones": {
+      "right_arm": "REPLACE_WITH_ACTUAL_BONE_NAME"
+    }
+  },
+  "apply": false
+}

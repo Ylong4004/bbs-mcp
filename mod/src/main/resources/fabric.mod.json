@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "bbs_mcp",
+  "version": "${version}",
+  "name": "BBS MCP",
+  "description": "通过 MCP 直接编辑 BBS FS 原生动画时间轴、骨骼和渲染反馈。",
+  "authors": ["歪浪Ylong"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.ylong.bbsmcp.BbsMcpClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "bbs": ">=2.7-0 <2.8-0"
+  },
+  "suggests": { "irlite": "*" }
+}

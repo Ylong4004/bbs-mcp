@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "keys": 20000,
+  "seconds": 0.6762095000012778,
+  "dedup_seconds": 0.17929990000266116,
+  "film": "bbs_mcp_benchmark/cc28300e-7fb3-450c-8d49-eb9c0c4f3790",
+  "saved": true,
+  "undo_redo_verified": true
+}

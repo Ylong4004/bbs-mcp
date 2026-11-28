@@ -1,0 +1,66 @@
+plugins {
+    id 'fabric-loom' version '1.16.3'
+}
+
+version = '0.1.0'
+group = 'dev.ylong'
+base { archivesName = 'bbs-mcp' }
+
+repositories { mavenCentral() }
+
+def gameDir = providers.gradleProperty('gameDir').orElse('D:/PCL2/MinecraftPcl/versions/1.21.11-Fabric 0.20.1')
+def bbsJar = providers.gradleProperty('bbsJar').orElse(gameDir.map { "$it/mods/bbs-2.7-1.21.11.jar" })
+def asciiSodium = rootProject.file('.gradle/native-mod-inputs/sodium.jar')
+if (providers.gradleProperty('withIRLights').isPresent()) {
+    def sodiumInput = fileTree(gameDir.get() + '/mods').matching { include '*sodium*.jar' }.singleFile
+    asciiSodium.parentFile.mkdirs()
+    if (!asciiSodium.exists() || !java.util.Arrays.equals(sodiumInput.bytes, asciiSodium.bytes)) {
+        java.nio.file.Files.copy(sodiumInput.toPath(), asciiSodium.toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+    }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings 'net.fabricmc:yarn:1.21.11+build.6:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.6+1.21.11'
+    modImplementation files(bbsJar.get())
+    if (providers.gradleProperty('withIRLights').isPresent()) {
+        modImplementation files(gameDir.get() + '/mods/irlite-1.1.8+mc1.21.11.jar')
+        // Loom development runs do not automatically put nested mod jars on the classpath.
+        modRuntimeOnly files(zipTree(gameDir.get() + '/mods/irlite-1.1.8+mc1.21.11.jar').matching { include 'META-INF/jars/irl-core-*.jar' })
+        modRuntimeOnly files(gameDir.get() + '/mods/iris-fabric-1.10.8+mc1.21.11.jar')
+        modRuntimeOnly files(asciiSodium)
+        runtimeOnly files(zipTree(gameDir.get() + '/mods/iris-fabric-1.10.8+mc1.21.11.jar').matching {
+            include 'META-INF/jars/antlr4-runtime-*.jar', 'META-INF/jars/glsl-transformer-*.jar', 'META-INF/jars/jcpp-*.jar'
+        })
+    }
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand version: project.version }
+}
+test { useJUnitPlatform() }
+loom {
+    runs {
+        client {
+            vmArg '-XX:-OmitStackTraceInFastThrow'
+            if (providers.gradleProperty('selfTest').isPresent()) vmArg '-Dbbs.mcp.selftest=true'
+            if (providers.gradleProperty('testWorld').isPresent()) {
+                programArg '--quickPlaySingleplayer'
+                programArg 'bbs-mcp-test-world'
+            }
+            vmArg "-Djdk.net.unixdomain.tmpdir=${layout.projectDirectory.dir('.gradle/sockets').asFile.absolutePath}"
+        }
+    }
+}

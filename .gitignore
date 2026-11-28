@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+**/run/
+.venv/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.egg-info/
+upstream/
+dist/
+*.log
+*.token
+.local/
+.codex/config.toml

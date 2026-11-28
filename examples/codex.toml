@@ -1,0 +1,10 @@
+# Copy this table into ~/.codex/config.toml, or use the app's MCP server settings.
+# The HTTP /api endpoint belongs to the bridge; configure this stdio MCP process.
+[mcp_servers.bbs_mcp]
+command = 'C:\path\to\bbs-mcp\python\.venv\Scripts\python.exe'
+args = ['-m', 'bbs_mcp.server', '--game-dir', 'C:\path\to\minecraft-instance']
+startup_timeout_sec = 20
+tool_timeout_sec = 60
+
+[mcp_servers.bbs_mcp.env]
+PYTHONUTF8 = '1'

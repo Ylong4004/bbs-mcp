@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "film": "bbs_mcp_editorcheck/7507e755-a046-49de-9bed-8eb36280f778",
+  "checks": [
+    "native_editor_undo_of_mcp_batch",
+    "native_editor_redo_of_mcp_batch",
+    "native_manual_edit_visible_to_mcp_and_save",
+    "native_loop_block"
+  ]
+}
